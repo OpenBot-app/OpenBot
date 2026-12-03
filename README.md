@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="../../releases/latest">
-    <img width="100%" alt="OpenBot — AI coworkers. Ready for the enterprise." src="app/src/assets/openbot-logo.png" />
+    <img width="72" alt="OpenBot — AI coworkers. Ready for the enterprise." src="app/src/assets/openbot-logo.png" />
   </a>
 </div>
 
