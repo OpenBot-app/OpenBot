@@ -17,6 +17,10 @@ Choose your models. Bring your agents. Own your infrastructure.
 
 </div>
 
+https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644
+
+<p align="center"><sub>Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it sends. Take over when it needs you, and connect the agents you already run.</sub></p>
+
 ## Install
 
 The easiest way to get started is with the fully self-contained app that runs on your laptop, combining the OpenBot frontend and Docker-based backend in one application.
